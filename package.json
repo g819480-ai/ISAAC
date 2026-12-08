@@ -64,3 +64,6 @@
     "youtube-dl-exec@3.1.8": true
   }
 }
+"resolutions": {
+  "libsignal": "6.0.0"
+}
